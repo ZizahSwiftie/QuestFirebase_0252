@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "231015376720",
+    "project_id": "kotlinfirebase-2da44",
+    "storage_bucket": "kotlinfirebase-2da44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:231015376720:android:16f06a543a002dc0b2ee55",
+        "android_client_info": {
+          "package_name": "com.example.lastmeet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIIOqm6YGC08Rye45vFdH4eaESJ7JW48s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
